@@ -1,2 +1,2 @@
-# apw_lab2
-trading
+# apw_lab3
+monte carlo + bootstrapping
